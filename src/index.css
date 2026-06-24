@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #4285F4;
+  --color-google-red: #EA4335;
+  --color-google-yellow: #FBBC05;
+  --color-google-green: #34A853;
+  --color-secondary-container: #20BEFF;
+  --color-secondary-container-dark: #004c6a;
+  
+  --color-surface-light: #F8F9FA;
+  --color-surface-dark: #0f172a;
+  --color-bg-light: #FFFFFF;
+  --color-bg-dark: #0a0a0a;
+  --color-border-light: #E5E7EB;
+  --color-border-dark: #1e293b;
+  --color-text-light: #1F2937;
+  --color-text-dark: #e2e8f0;
+
+  --color-gray-50: #f8fafc;
+  --color-gray-100: #f1f5f9;
+  --color-gray-200: #e2e8f0;
+  --color-gray-300: #cbd5e1;
+  --color-gray-400: #94a3b8;
+  --color-gray-500: #64748b;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1e293b;
+  --color-gray-900: #0f172a;
+  --color-gray-950: #0a0a0a;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom animated grids and lines matching Agentic Learning Canvas style specifications */
+.canvas-dot-grid-light {
+  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.canvas-dot-grid-dark {
+  background-image: radial-gradient(#374151 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Scrollbar behaviors */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+/* Custom styling override for React Flow connection line default colors */
+.react-flow__connectionline {
+  stroke: #4285F4 !important;
+  stroke-width: 2px !important;
+}
+
+/* Slide Drawer animation rules */
+.detail-panel {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Override default focus-ring outlines */
+button:focus, input:focus, select:focus {
+  outline: none;
+}

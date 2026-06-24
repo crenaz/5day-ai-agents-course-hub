@@ -1,0 +1,6 @@
+{
+  "name": "5-Days of AI Agents Course Hub",
+  "description": "Interactive roadmap tracking podcasts, livestreams, whitepapers, and codelabs for the 5-Days of AI Agents Intensive Vibe Coding Course with Google, hosted by Kaggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
