@@ -125,11 +125,11 @@ export default function Navbar({
 
         {/* GitHub Shortcut */}
         <a
-          href="https://github.com"
+          href="https://github.com/crenaz/5day-ai-agents-course-hub"
           target="_blank"
           referrerPolicy="no-referrer"
           className="p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg text-gray-600 dark:text-gray-300 transition-colors"
-          title="Google AI Skills Repository"
+          title="5 Day AI Agents Course Hub Repository"
         >
           <Github className="w-5 h-5" />
         </a>
@@ -140,7 +140,7 @@ export default function Navbar({
           className="p-2 justify-center items-center rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer"
           title={currentTheme === 'light' ? 'Enable Dark Mode' : 'Enable Light Mode'}
         >
-          {currentTheme === 'light' ? (
+          {currentTheme === 'dark' ? (
             <Moon className="w-5 h-5" />
           ) : (
             <Sun className="w-5 h-5 text-google-yellow fill-google-yellow" />
