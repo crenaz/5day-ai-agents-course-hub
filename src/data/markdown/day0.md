@@ -4,13 +4,12 @@ Welcome to the **5-Days of AI Agents Intensive Course**! Day 0 is designed to ge
 
 ## Prerequisites & Installation
 
-To participate in the course, make sure you have standard development environments configured of Node.js 18+ or Python 3.10+.
+To participate in the course, make sure you have standard development environments configured of Go, Node.js 18+ or Python 3.10+.
 
-### 1. Clone the Starter Code
+### 1. Install the ax CLI directly from the repository:
 ```bash
-git clone https://github.com/google/intensive-agents-vibe-starter
-cd intensive-agents-vibe-starter
-npm install
+go install github.com/google/ax/cmd/ax@latest
+cd ax
 ```
 
 ### 2. Configure Your Environment Variables

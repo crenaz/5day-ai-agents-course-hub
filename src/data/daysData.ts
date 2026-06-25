@@ -27,20 +27,20 @@ export const COURSE_NODES: CourseNodeData[] = [
   {
     id: 'day0',
     title: 'Day 0: Getting Started',
-    type: 'video',
+    type: 'codelab',
     status: 'completed',
     category: 'GETTING STARTED',
     description: 'Establish prerequisites, download necessary SDKs, and verify connection to Google Gemini API.',
-    estTime: '15 mins',
+    estTime: '55 mins',
     day: 0,
     objectives: [
-      'Download and register Google AI Studio account & get Gemini API Key',
-      'Deploy starter template to verify development env',
-      'Confirm node connectivity loops successfully'
+      'Download, Installing and configuring Antigravity',
+      'Exploring key concepts of Antigravity like working with Agents, Workspaces and more',
+      'Customizing Antigravity via various settings and as per your preferences'
     ],
     relatedResources: [
-      { title: 'AI Studio Quickstart', url: 'https://ai.google.dev' },
-      { title: 'Starter GitHub Repository', url: 'https://github.com/google/intensive-agents-vibe-starter' }
+      { title: 'Day 0 - Troubleshooting and FAQs', url: 'https://www.kaggle.com/code/kaggle5daysofai/day-0-troubleshooting-and-faqs' },
+      { title: 'Getting Started with Google Antigravity', url: 'https://codelabs.developers.google.com/getting-started-google-antigravity#0' }
     ],
     imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDQWi2ZphHVL5dmSwo-usYFDOSwfKG_-dBgFo5D7Yo4LTc816YTHOUPYO7wgWE120aK7oHuLyZUt8wtMJhI2_INVt7XVu6bk_Eoq2c0Y9eu-w2ieAxWduLlGJq-Q_AIq0Pfnkd-PigYdzZ0uuzVlSJ-ycFX4dQFHg0uMlw73H_UyaH6iZtUgG66QSykZXr4CqvGnHGleS8mtCu1cT7DeHpjnUrUgBH74BO4JjmVIE6jpzWvz29iR9eWyID0eOBPayn9thehcWA7YHc',
     markdownKey: 'day0'
@@ -319,7 +319,7 @@ export const INITIAL_FLOW_NODES = [
   {
     id: 'day0',
     type: 'customCourseNode',
-    position: { x: 350, y: 50 },
+    position: { x: 50, y: 50 },
     data: COURSE_NODES.find(n => n.id === 'day0'),
   },
   // Day 1 Core

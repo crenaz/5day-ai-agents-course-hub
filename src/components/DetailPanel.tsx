@@ -156,7 +156,7 @@ export default function DetailPanel({
         <div className="p-5 border-t border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-850 flex flex-col gap-3">
           {/* Main platform link to slide to asset */}
           <a
-            href={node.externalUrl || 'https://ai.google.dev'}
+            href={node.externalUrl || 'https://codelabs.developers.google.com/getting-started-google-antigravity'}
             target="_blank"
             referrerPolicy="no-referrer"
             className="w-full text-center py-3 text-xs font-black text-white bg-primary hover:bg-primary/95 shadow-md shadow-primary/25 rounded-xl cursor-pointer duration-200 flex items-center justify-center gap-2"

@@ -136,14 +136,14 @@ export default function Navbar({
 
         {/* Theme Toggle Button */}
         <button
-          onClick={() => setTheme(currentTheme === 'light' ? 'dark' : 'light')}
+          onClick={() => setTheme(currentTheme === 'dark' ? 'light' : 'dark')}
           className="p-2 justify-center items-center rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-300 transition-colors cursor-pointer"
           title={currentTheme === 'light' ? 'Enable Dark Mode' : 'Enable Light Mode'}
         >
-          {currentTheme === 'dark' ? (
-            <Moon className="w-5 h-5" />
-          ) : (
+          {currentTheme === 'light' ? (
             <Sun className="w-5 h-5 text-google-yellow fill-google-yellow" />
+          ) : (
+            <Moon className="w-5 h-5" />
           )}
         </button>
       </div>
